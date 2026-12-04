@@ -1,8 +1,6 @@
 import { fetchArbitrageDeals } from '@/services/slickdeals';
 import Dashboard from '@/components/Dashboard';
 
-export const revalidate = 3600; // Revalidate every hour
-
 export default async function Home() {
   const products = await fetchArbitrageDeals();
 
@@ -17,7 +15,7 @@ export default async function Home() {
               <circle cx="12" cy="12" r="10"></circle>
               <polyline points="12 6 12 12 16 14"></polyline>
             </svg>
-            Hourly Deal Feed
+            Fresh Deal Feed
           </span>
           <span className="badge">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
